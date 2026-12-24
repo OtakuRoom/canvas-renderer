@@ -1,0 +1,53 @@
+{
+  "name": "@otakuroom/canvas-renderer",
+  "version": "1.0.2",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src",
+    "LICENSE",
+    "NOTICE",
+    "third-party",
+    "README.md"
+  ],
+  "dependencies": {
+    "@pixi/constants": "7.2.4",
+    "@pixi/graphics-extras": "7.2.4",
+    "@pixi/math": "7.2.4",
+    "@pixi/particle-emitter": "5.0.8",
+    "@pixi/ticker": "7.2.4",
+    "eventemitter3": "5.0.1"
+  },
+  "peerDependencies": {
+    "pixi.js": "7.2.4"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "license": "MIT",
+  "description": "Shared OtakuRoom browser canvas renderer",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test test/path_expression.test.mjs",
+    "build:test": "parcel build test/shared_renderer.html --target browser-test --no-source-maps"
+  },
+  "devDependencies": {
+    "parcel": "2.9.3",
+    "pixi.js": "7.2.4"
+  },
+  "targets": {
+    "main": false,
+    "types": false,
+    "browser-test": {
+      "context": "browser",
+      "distDir": ".tmp/shared-renderer",
+      "sourceMap": false
+    }
+  }
+}

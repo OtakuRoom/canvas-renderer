@@ -1,0 +1,6 @@
+Third-party notices for the shared renderer. Dependencies are installed separately.
+pixi.js and @pixi/constants, @pixi/math, @pixi/ticker 7.2.4: MIT; third-party/pixi.js-7.2.4.txt
+@pixi/graphics-extras 7.2.4: MIT; third-party/pixi-graphics-extras-7.2.4.txt
+@pixi/particle-emitter 5.0.8, including PathMovement referenced by our custom behavior: MIT; third-party/pixi-particle-emitter-5.0.8.txt
+eventemitter3 5.0.1: MIT; third-party/eventemitter3-5.0.1.txt
+eventemitter3 4.0.7 (Pixi transitive): MIT; third-party/eventemitter3-4.0.7.txt
